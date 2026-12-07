@@ -15,7 +15,7 @@ orientation = portrait
 android.permissions = INTERNET,VIBRATE
 android.api = 33
 android.minapi = 21
-android.ndk = 25c
+android.archs = arm64-v8a,armeabi-v7a
 p4a.branch = master
 
 [buildozer]
