@@ -28,7 +28,7 @@ jobs:
         run: buildozer -v android debug
 
       - name: رفع ملف APK كArtifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: logic-lock-apk
           path: bin/*.apk
